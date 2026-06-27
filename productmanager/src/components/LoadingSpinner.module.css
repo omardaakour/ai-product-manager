@@ -1,0 +1,11 @@
+.wrapper {
+  border-radius: 18px;
+  border: 1px solid var(--pm-border);
+  background: var(--pm-surface);
+}
+
+.spinner {
+  width: 3rem;
+  height: 3rem;
+  color: var(--pm-primary);
+}

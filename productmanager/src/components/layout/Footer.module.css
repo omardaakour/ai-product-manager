@@ -1,0 +1,27 @@
+.footer {
+  background: var(--pm-surface);
+  margin-top: auto;
+}
+
+.logoMark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+  background: var(--pm-gradient);
+  color: #fff;
+  font-size: 0.85rem;
+}
+
+.brand {
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: var(--pm-text);
+}
+
+.copy {
+  font-size: 0.85rem;
+  color: var(--pm-text-muted);
+}
